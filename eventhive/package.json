@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "tsup": "^9.0.0"
+  }
+}
